@@ -1,6 +1,7 @@
 ---
 title: 收藏
 icon: fas fa-link
+hide_in_sidebar: true
 order: 4
 ---
 
