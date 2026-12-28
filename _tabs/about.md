@@ -76,7 +76,7 @@ hello👋，QMMMS的博客欢迎你👏
 - [Jekyll与Github Pages建站](/posts/Jekyll与Github-pages建站/)，成果就是你现在看到的这个网页
 - 写过C, [C++](https://www.luogu.com.cn/user/574091#practice), Java, Python, Objective-C, C#, Assembly, HTML, CSS, JavaScript, SQL, R, shell script ~~然而大部分忘光了~~
 
-才疏学浅，诚惶诚恐，不吝赐教！欢迎你找我来玩！👼
+欢迎你找我来玩！👼
 
 - [gitee主页🏠](https://gitee.com/QMMMS)
 - [github主页🏠](https://github.com/QMMMS)
